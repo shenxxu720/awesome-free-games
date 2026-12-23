@@ -22,6 +22,7 @@ A curated list of the best online game platforms that prioritize **User Experien
     - [✨ Curated \& Clean (Ad-Free)](#-curated--clean-ad-free)
       - [61673 Games](#61673-games)
       - [CoolMathGames](#coolmathgames)
+      - [PlayFind](#playfind)
     - [🎨 Indie \& Experimental](#-indie--experimental)
       - [Itch.io](#itchio)
       - [GameJolt](#gamejolt)
@@ -84,6 +85,10 @@ A curated list of the best online game platforms that prioritize **User Experien
 #### [CoolMathGames](https://www.coolmathgames.com)
 *   **Best For:** Logic puzzles, strategy, and "brain training".
 *   **Why it's good:** Safe for work and school environments. Very few distracting ads compared to general sites.
+
+#### [PlayFind](https://findasmallgametoplay.com/)
+*   **Best For:** Finding small browser games for a short break, with categories such as puzzles, relaxing games, mouse-only and touch-friendly games.
+*   **Pros:** Free to play instantly, no download and no registration. Available in English, Chinese, Japanese and Korean.
 
 ### 🎨 Indie & Experimental
 
