@@ -34,12 +34,13 @@ A curated list of the best online game platforms that prioritize **User Experien
     - [🛡️ Retro \& Classics](#️-retro--classics)
       - [Armor Games](#armor-games)
       - [Kongregate](#kongregate)
+      - [PlayRetroHub](#playretrohub)
       - [Y8.com](#y8com)
   - [🎮 Top Picks by Genre (2026)](#-top-picks-by-genre-2026)
     - [🔥 Anime \& Fighting](#-anime--fighting)
     - [🏰 Strategy \& Tower Defense](#-strategy--tower-defense)
     - [🏃‍♂️ Endless Runners](#️-endless-runners)
-    - [🔫 IO \& Multiplayer](#-io--multiplayer)
+   - [🔫 IO \& Multiplayer](#-io--multiplayer)
     - [🧩 Puzzle \& Logic](#-puzzle--logic)
   - [🛠️ For Developers](#️-for-developers)
   - [❓ FAQ](#-faq)
@@ -131,7 +132,12 @@ A curated list of the best online game platforms that prioritize **User Experien
 
 #### [Kongregate](https://www.kongregate.com)
 *   **Best For:** Idle games and community chat.
-*   **Note:** Now focuses more on publishing, but the legacy web portal is still active.
+* **Note:** Now focuses more on publishing, but the legacy web portal is still active.
+
+
+#### [PlayRetroHub](https://playretrohub.com/)
+* **Best For:** Retro console games in the browser.
+* **Pros:** Free browser retro game platform with 14,000+ classic games, no ads-heavy experience, playable instantly in the browser, with save states and 2-player support.
 
 #### [Y8.com](https://www.y8.com)
 *   **Best For:** Fighting games and car games.
